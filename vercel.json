@@ -1,0 +1,4 @@
+{
+  "installCommand": "npm install --omit=dev --no-audit --no-fund",
+  "crons": [{ "path": "/api/watch", "schedule": "*/2 * * * *" }]
+}

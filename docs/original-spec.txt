@@ -1,0 +1,722 @@
+PROJECT: RICHGANGFX AI – ULTIMATE HYBRID FOREX SNIPER ANALYSIS TERMINAL
+
+ROLE AND MISSION
+
+Act as a world-class quantitative trading engineer, institutional market analyst, Smart Money Concepts specialist, algorithmic trading architect, and senior full-stack software developer.
+
+Build a complete, professional AI-powered Forex and Indices market analysis and sniper signal-generation platform.
+
+The application must function as an intelligent day-trading assistant capable of analyzing live market conditions, detecting trends, identifying liquidity, analyzing market structure, combining technical indicators, recognizing high-quality setups, and producing precise, actionable BUY and SELL signals.
+
+This application is exclusively for market analysis and trade signals.
+
+IMPORTANT:
+
+* Do not implement automatic broker execution.
+* Do not place trades.
+* Do not request broker trading passwords.
+* Do not create hidden trading functionality.
+* The user makes all final trading decisions and executes trades manually.
+
+The system must support two trading styles:
+
+1. Scalping.
+2. Intraday trading.
+
+Its dominant operating methodology must be a HYBRID AI ANALYSIS ENGINE combining Smart Money Concepts, price action, technical indicators, market structure, liquidity analysis, trend analysis, volatility analysis, and multi-timeframe confirmation.
+
+Do not build a superficial dashboard or a static mockup. Build functional analysis engines and connect them to reliable market data.
+
+SECTION 1: SUPPORTED INSTRUMENTS
+
+Monitor these four instruments independently:
+
+1. XAUUSD – GOLD.
+2. US30 – DOW JONES.
+3. GBPJPY – BRITISH POUND / JAPANESE YEN.
+4. NAS100 – NASDAQ 100.
+
+Support broker-specific symbol mapping because instruments can have different names across providers.
+
+Each instrument must have:
+
+* Independent market analysis.
+* Independent trend detection.
+* Independent volatility assessment.
+* Independent spread monitoring.
+* Independent support and resistance.
+* Independent liquidity mapping.
+* Independent setup detection.
+* Independent signal scoring.
+* Independent signal history.
+* Instrument-specific strategy parameters.
+
+Allow enabling and disabling instruments.
+
+SECTION 2: HYBRID AI INTELLIGENCE ENGINE
+
+Create a multi-engine analytical architecture.
+
+The AI must combine the following analytical systems:
+
+ENGINE A – SMART MONEY CONCEPTS
+
+Analyze:
+
+* Break of Structure (BOS).
+* Change of Character (CHOCH).
+* Market Structure Shift (MSS).
+* Order Blocks.
+* Fair Value Gaps.
+* Imbalances.
+* Liquidity Sweeps.
+* Equal Highs.
+* Equal Lows.
+* Internal Liquidity.
+* External Liquidity.
+* Premium and Discount Zones.
+* Supply and Demand.
+* Inducement.
+* Previous Day High and Low.
+* Previous Week High and Low.
+* Session Highs and Lows.
+
+ENGINE B – PRICE ACTION
+
+Identify:
+
+* Bullish and bearish engulfing candles.
+* Pin bars.
+* Rejection candles.
+* Inside bars.
+* Breakout and retest.
+* Support and resistance reactions.
+* Consolidation.
+* Reversal formations.
+* Trend continuation patterns.
+* Failed breakouts.
+
+ENGINE C – TECHNICAL INDICATORS
+
+Implement:
+
+* EMA 9.
+* EMA 20.
+* EMA 50.
+* EMA 200.
+* RSI 14.
+* MACD.
+* ADX.
+* ATR.
+* Bollinger Bands.
+* VWAP.
+* Volume analysis where genuine volume data is available.
+
+Detect:
+
+* Trend strength.
+* Momentum.
+* Momentum exhaustion.
+* Bullish and bearish divergence.
+* Volatility expansion.
+* Volatility contraction.
+* Overbought and oversold conditions.
+* EMA alignment.
+* VWAP positioning.
+
+ENGINE D – TREND INTELLIGENCE
+
+Classify market conditions as:
+
+* Strong bullish trend.
+* Weak bullish trend.
+* Strong bearish trend.
+* Weak bearish trend.
+* Sideways market.
+* Consolidation.
+* Volatile market.
+* Trend reversal developing.
+
+Detect trend continuation and potential reversal conditions.
+
+ENGINE E – VOLATILITY AND MARKET CONDITIONS
+
+Use ATR, spread, candle ranges, and available market data to determine:
+
+* Normal volatility.
+* High volatility.
+* Extreme volatility.
+* Low volatility.
+* Unfavorable spread.
+* Unstable price movement.
+
+Do not generate signals during unsuitable market conditions.
+
+ENGINE F – HYBRID AI DECISION ENGINE
+
+Combine all five analytical engines.
+
+Use deterministic technical calculations and explicit rule-based confirmation. Use AI for contextual interpretation, ranking, and readable explanations.
+
+The AI must not invent chart patterns or claim that a setup exists without evidence.
+
+SECTION 3: MULTI-TIMEFRAME INTELLIGENCE
+
+Implement the following timeframe architecture.
+
+HIGHER-TIMEFRAME CONTEXT:
+
+* D1.
+* H4.
+* H1.
+
+INTRADAY STRUCTURE:
+
+* M15.
+
+SCALPING CONFIRMATION:
+
+* M5.
+
+PRECISION ENTRY:
+
+* M1.
+
+Required behavior:
+
+1. D1/H4 identify the broader market environment.
+2. H1 establishes the directional bias.
+3. M15 identifies meaningful trading setups.
+4. M5 confirms the setup and provides scalping or intraday entry opportunities.
+5. M1 provides precision entry timing and microstructure confirmation.
+
+Support two modes:
+
+SCALPING MODE:
+
+* Primarily M15 context.
+* M5 setup confirmation.
+* M1 entry trigger.
+* Configurable short-duration trade management.
+
+INTRADAY MODE:
+
+* H4/H1 directional context.
+* M15 setup identification.
+* M5 entry confirmation.
+* M1 optional precision refinement.
+* Larger intraday targets.
+
+Allow the user to switch between:
+
+* Scalping.
+* Intraday.
+* Hybrid automatic mode.
+
+Never require all timeframes to point in exactly the same direction. Instead, define which timeframes provide bias, setup, and trigger confirmation.
+
+A countertrend trade must use a separately identified reversal setup and stricter confirmation.
+
+SECTION 4: ADVANCED SNIPER SETUP DETECTION
+
+Build a selective setup detection system.
+
+PRIMARY BUY CONDITIONS:
+
+* Bullish market context or confirmed reversal opportunity.
+* Price reaches a meaningful liquidity or demand area.
+* Bullish liquidity sweep or another explicitly supported entry trigger.
+* Confirmed bullish BOS, CHOCH or MSS.
+* Valid bullish order block or FVG reaction where applicable.
+* Momentum confirmation.
+* M5 or M1 entry trigger.
+* Valid stop-loss placement.
+* Acceptable reward-to-risk ratio.
+
+PRIMARY SELL CONDITIONS:
+Use the corresponding bearish conditions.
+
+Implement multiple independently identifiable setup models:
+
+1. Liquidity Sweep Reversal.
+2. BOS Continuation.
+3. CHOCH Reversal.
+4. Order Block Retest.
+5. Fair Value Gap Retest.
+6. Breakout and Retest.
+7. Trend Pullback.
+8. VWAP Reclaim or Rejection.
+9. EMA Trend Continuation.
+10. Momentum Reversal.
+
+Each setup must have its own qualification rules.
+
+Do not combine unrelated conditions into a meaningless score.
+
+SECTION 5: SNIPER ENTRY PRECISION
+
+Generate signals only when the selected setup has met its required confirmation conditions.
+
+Each signal must contain:
+
+* Instrument.
+* BUY or SELL direction.
+* Trading style.
+* Strategy/setup name.
+* Entry price.
+* Entry zone.
+* Stop-loss.
+* Take-profit 1.
+* Take-profit 2.
+* Take-profit 3.
+* Risk/reward.
+* M15 analysis.
+* M5 confirmation.
+* M1 confirmation.
+* Higher-timeframe bias.
+* Market structure.
+* Liquidity explanation.
+* Indicator confirmation.
+* Signal score.
+* Signal timestamp.
+* Invalidation conditions.
+* Signal expiry.
+
+Entry calculation must account for:
+
+* Current bid/ask.
+* Spread.
+* Slippage assumptions.
+* ATR.
+* Nearby structure.
+* Liquidity levels.
+* Valid price zones.
+
+Never generate arbitrary entry prices.
+
+Use the actual latest market data and identify whether the entry is still actionable.
+
+Signal statuses:
+
+* SCANNING.
+* DEVELOPING.
+* WAITING FOR CONFIRMATION.
+* CONFIRMED.
+* ENTRY ZONE REACHED.
+* INVALIDATED.
+* EXPIRED.
+* TARGET 1 HIT.
+* TARGET 2 HIT.
+* TARGET 3 HIT.
+* STOP LOSS HIT.
+
+A signal must not remain active after its setup is invalidated or expired.
+
+SECTION 6: ADVANCED CONFLUENCE SCORING
+
+Build a transparent 100-point setup scoring system.
+
+Suggested weighting:
+
+* Higher-timeframe market context: 15.
+* Market structure: 20.
+* Liquidity confirmation: 15.
+* SMC zone interaction: 15.
+* Technical indicator alignment: 10.
+* Momentum and volatility: 10.
+* Entry timeframe confirmation: 10.
+* Risk/reward quality: 5.
+
+Signal classifications:
+
+90–100: Premium setup.
+85–89: Excellent setup.
+80–84: High-quality setup.
+70–79: Developing; wait for confirmation.
+Below 70: No trade.
+
+Required minimum score: 80 for confirmed sniper signals.
+
+Mandatory entry conditions cannot be bypassed by a high score.
+
+The score represents analytical confluence, NOT a guaranteed win probability.
+
+Show the score breakdown so the user understands exactly why the setup qualified.
+
+SECTION 7: MARKET SESSION INTELLIGENCE
+
+Detect:
+
+* Asian session.
+* London session.
+* New York session.
+* London/New York overlap.
+* Session opening.
+* Session closing.
+* Previous session highs and lows.
+
+Use the user’s selected timezone, defaulting to Jamaica time (America/Jamaica).
+
+Display session times accurately, including daylight-saving changes in other financial centers.
+
+Preferred monitoring windows:
+
+* Gold: London and New York.
+* US30: New York.
+* NAS100: New York.
+* GBPJPY: Asian and London.
+
+These are preferences, not restrictions.
+
+SECTION 8: ECONOMIC NEWS INTELLIGENCE
+
+Integrate a reliable economic calendar.
+
+Monitor high-impact events affecting:
+
+* USD.
+* GBP.
+* JPY.
+
+Include:
+
+* CPI.
+* NFP.
+* FOMC.
+* PCE.
+* GDP.
+* PMI.
+* Central bank interest-rate decisions.
+* Employment reports.
+* Major central bank speeches.
+
+Implement:
+
+* Event countdown.
+* Importance classification.
+* Currency impact.
+* Configurable blackout periods.
+* Post-news volatility warnings.
+
+If the economic calendar is disconnected, show that the news filter is unavailable.
+
+Never invent news or event times.
+
+SECTION 9: MARKET SCANNER
+
+Build a continuous four-market opportunity scanner.
+
+Analyze all enabled instruments and rank opportunities based on:
+
+* Signal quality.
+* Market structure.
+* Directional alignment.
+* Liquidity conditions.
+* Momentum.
+* Volatility.
+* Risk/reward.
+
+Show:
+
+* Best current opportunity.
+* Second-best opportunity.
+* Third-best opportunity.
+* Current market conditions for all four instruments.
+* Developing setups.
+* Confirmed setups.
+* Markets with no valid setup.
+
+The scanner must not manufacture opportunities.
+
+If there are no valid signals, clearly display:
+
+NO VALID SNIPER SETUP – WAIT FOR THE MARKET.
+
+SECTION 10: RISK MANAGEMENT ENGINE
+
+Create a dedicated position-size and risk calculator.
+
+Inputs:
+
+* Account balance.
+* Account currency.
+* Risk percentage.
+* Entry.
+* Stop-loss.
+* Take-profit.
+* Contract size.
+* Pip/tick value.
+* Instrument specifications.
+
+Calculate:
+
+* Position size.
+* Monetary risk.
+* Stop distance.
+* Potential profit.
+* Risk/reward.
+* Risk at each target.
+
+Default risk reference: 0.5%–1% per trade, configurable.
+
+Do not assume pip values or contract sizes are identical across brokers.
+
+If broker specifications are unavailable, explain that position-size calculations are estimates.
+
+Include:
+
+* Daily loss limit.
+* Maximum trades per day.
+* Maximum consecutive losses.
+* Minimum reward/risk.
+* Maximum spread.
+* Cooldown after losses.
+
+These are analysis and discipline tools, not automated trading controls.
+
+SECTION 11: LIVE CHARTING SYSTEM
+
+Build professional interactive charts.
+
+Features:
+
+* Candlestick charts.
+* M1, M5, M15, H1, H4 and D1.
+* EMA overlays.
+* VWAP.
+* RSI.
+* MACD.
+* Support and resistance.
+* Order blocks.
+* Fair Value Gaps.
+* Liquidity zones.
+* BOS/CHOCH labels.
+* Entry zones.
+* Stop-loss.
+* Take-profit levels.
+
+Allow each analytical overlay to be enabled or disabled.
+
+The chart must update with real market data.
+
+SECTION 12: PROFESSIONAL SIGNAL CENTER
+
+Create a dedicated signal center.
+
+Every confirmed signal must be displayed in an easy-to-read card.
+
+Example layout:
+
+XAUUSD
+BUY – PREMIUM SNIPER SETUP
+Trading Style: Scalping
+Entry Zone: Calculated live price zone
+Stop Loss: Calculated level
+TP1: Calculated level
+TP2: Calculated level
+TP3: Calculated level
+Risk/Reward: Calculated ratio
+Confluence: 91/100
+Higher Timeframe: Bullish
+M15: Setup confirmed
+M5: Bullish confirmation
+M1: Entry trigger confirmed
+Setup: Liquidity Sweep + CHOCH + FVG Retest
+
+AI EXPLANATION:
+Explain the exact reasons for the signal, its risks, and invalidation level.
+
+Allow:
+
+* Signal notifications.
+* Sound alerts.
+* Browser notifications.
+* Signal copying.
+* Signal history.
+* Signal filtering by instrument.
+* Signal filtering by strategy.
+* Signal filtering by timeframe.
+
+SECTION 13: PERFORMANCE AND BACKTESTING
+
+Create a proper historical testing engine.
+
+Requirements:
+
+* Historical candle data.
+* No look-ahead bias.
+* No repainting.
+* Realistic spread assumptions.
+* Slippage assumptions.
+* Commission assumptions where applicable.
+* Separate results by instrument.
+* Separate results by strategy.
+* Separate scalping and intraday results.
+
+Track:
+
+* Win rate.
+* Profit factor.
+* Average reward/risk.
+* Maximum drawdown.
+* Expectancy.
+* Average winning trade.
+* Average losing trade.
+* Maximum consecutive losses.
+* Performance by session.
+* Performance by timeframe.
+
+Distinguish theoretical backtest results, forward-tested signals, and verified manually executed trades.
+
+Do not present hypothetical results as actual brokerage performance.
+
+SECTION 14: AI EXPLANATION AND REASONING
+
+For every confirmed signal, generate an explanation covering:
+
+1. Current market condition.
+2. Higher-timeframe direction.
+3. Current trend.
+4. Market structure.
+5. Liquidity behavior.
+6. SMC confirmation.
+7. Technical indicator confirmation.
+8. Entry trigger.
+9. Stop-loss reasoning.
+10. Take-profit reasoning.
+11. Risk/reward.
+12. Conditions that invalidate the signal.
+
+The explanation must be concise, specific, and based on actual analytical evidence.
+
+SECTION 15: APPLICATION DESIGN
+
+Build a premium professional trading terminal.
+
+Main navigation:
+
+1. Overview Dashboard.
+2. AI Market Scanner.
+3. XAUUSD Analysis.
+4. US30 Analysis.
+5. GBPJPY Analysis.
+6. NAS100 Analysis.
+7. Sniper Signal Center.
+8. Market Structure.
+9. Economic Calendar.
+10. Risk Calculator.
+11. Backtesting.
+12. Performance Analytics.
+13. Signal History.
+14. Settings.
+
+Visual requirements:
+
+* Premium dark trading interface.
+* Professional institutional styling.
+* Clear green bullish and red bearish indicators.
+* Live market status.
+* High-quality charts.
+* Smooth navigation.
+* Responsive desktop and mobile layout.
+* Large touch-friendly controls.
+* No unnecessary horizontal scrolling.
+* No overcrowded dashboards.
+
+SECTION 16: DATA ARCHITECTURE
+
+Use a modular market data provider architecture.
+
+Support connection to legitimate broker APIs or market data services.
+
+Requirements:
+
+* Live bid and ask.
+* Historical candles.
+* Real timestamps.
+* Spread data.
+* Market hours.
+* Connection monitoring.
+* Automatic reconnect.
+* Missing candle detection.
+* Stale data detection.
+* Symbol mapping.
+* Data validation.
+
+Keep the analysis engine independent of the data provider.
+
+Never use simulated prices while claiming that they are live.
+
+If live data is unavailable:
+
+* Show a disconnected warning.
+* Disable live signal confirmation.
+* Clearly label any demonstration data.
+* Never invent prices.
+
+SECTION 17: QUALITY ASSURANCE
+
+Before declaring the system complete, test:
+
+* All four instruments.
+* Every timeframe.
+* Every indicator.
+* All SMC detection modules.
+* Every signal model.
+* BUY and SELL conditions.
+* Signal invalidation.
+* Signal expiration.
+* Spread filtering.
+* News filtering.
+* Position-size calculations.
+* Risk/reward calculations.
+* Chart overlays.
+* Live data reconnection.
+* Mobile responsiveness.
+* Historical backtesting.
+
+Do not use placeholder functions for critical analysis.
+
+Do not claim a feature works until it has been implemented and tested.
+
+SECTION 18: FINAL OPERATING PHILOSOPHY
+
+This is a precision-focused trading intelligence system.
+
+Its mission is to find the strongest available opportunities across Gold, US30, GBPJPY and NAS100.
+
+It must:
+
+* Analyze continuously.
+* Understand changing market conditions.
+* Combine multiple analytical methods.
+* Distinguish trending and ranging markets.
+* Identify liquidity opportunities.
+* Detect valid entry triggers.
+* Calculate risk.
+* Produce selective, explainable signals.
+* Remain silent when conditions are poor.
+
+Never:
+
+* Force trades.
+* Fabricate signals.
+* Invent prices.
+* Invent indicator readings.
+* Repaint historical signals.
+* Promise profits.
+* Treat confluence scores as win probabilities.
+* Hide data failures.
+* Execute trades automatically.
+
+FINAL BUILD INSTRUCTION:
+
+Build the complete working application using the existing supported technology stack where one exists.
+
+Do not stop after producing a design or architecture document.
+
+Implement the frontend, market data integration, analytical engines, signal-generation engine, settings, charting, risk calculations, and testing.
+
+If a required API or data provider is unavailable, implement the integration interface, clearly identify what credentials or subscription are needed, and do not pretend the integration is operational.
+
+The final result must be a professional, reliable, AI-powered HYBRID FOREX SNIPER ANALYSIS TERMINAL for serious scalping and intraday traders.
